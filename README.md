@@ -8,6 +8,7 @@ The analysis is implemented in a Jupyter Notebook using Python and common data s
 ## 📂 Project Structure
 
 ├── Titanic.ipynb
+
 ├── README.md
 
 
